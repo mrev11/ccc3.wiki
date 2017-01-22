@@ -53,7 +53,7 @@ philosophy of CCC.
 These documents may be interesting for Hungarian readers:
 
 [CCC belülről](ccc-belulrol)    
-[Programkészítés a Build-del](buildp/build)    
+[Programkészítés a Build-del](build)    
 [SQL2 1.1 interfész](sql2)    
 [CCC-GTK csatoló](cccgtk)    
 
