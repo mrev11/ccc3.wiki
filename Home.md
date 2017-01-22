@@ -45,8 +45,8 @@ together with Clipper. This way the class libraries have less importance,
 because the infrastructure accesible from C is always available. This is the
 philosophy of CCC.
 
-[Linux Install](wiki/doc/install-linux)    
-[Windows Install](wiki/doc/install-windows)    
+[Linux Install](install-linux)    
+[Windows Install](install-windows)    
 
 
 
